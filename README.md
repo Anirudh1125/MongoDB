@@ -1,38 +1,3 @@
-Your README file is **almost perfect**, but a few things must be fixed:
-
----
-
-# ✅ **I will fix your README EXACTLY and insert your images properly.**
-
-Your images are inside the folder:
-
-```
-image/
-```
-
-and you renamed them as:
-
-```
-server-running.png
-post-create-student.png
-get-all-students.png
-get-one-student.png
-put-update-student.png
-delete-student.png
-get-all-empty.png
-```
-
-So your README must reference them **like this**:
-
-```
-![description](./image/file-name.png)
-```
-
----
-
-# ✅ **Here is your FULLY FIXED README.md — Copy/Paste this over your file**
-
-```md
 # 📚 Student Management REST API
 
 ### **Author: Anirudh Amuda (ID: 001674734)**
@@ -233,8 +198,7 @@ DELETE http://localhost:5050/students/<id>
 # 📝 Notes
 
 * All CRUD endpoints were tested using Thunder Client.
-* MongoDB Atlas connection is functional.
+* MongoDB Atlas connection is functional
 * Server runs successfully at **[http://localhost:5050](http://localhost:5050)**.
 * The project meets all assignment requirements.
-
 ---
