@@ -81,7 +81,8 @@ http://localhost:5050
 
 ### ✅ Server Running Screenshot
 
-![Server Running](./image/server-running.png)
+![Server Running](image/server-running.png)
+
 
 ---
 
@@ -109,7 +110,8 @@ POST http://localhost:5050/students
 
 ### 📸 Screenshot
 
-![POST Create Student](./image/post-create-student.png)
+![Create Student](image/post-create-student.png)
+
 
 ---
 
@@ -123,7 +125,8 @@ GET http://localhost:5050/students
 
 ### 📸 Screenshot
 
-![GET All Students](./image/get-all-students.png)
+![Get All Students](image/get-all-students.png)
+
 
 ---
 
@@ -131,7 +134,7 @@ GET http://localhost:5050/students
 
 (After deleting records)
 
-![GET All Empty](./image/get-all-empty.png)
+![GET All Empty](image/get-all-empty.png)
 
 ---
 
@@ -143,7 +146,8 @@ GET http://localhost:5050/students/<id>
 
 ### 📸 Screenshot
 
-![GET One Student](./image/get-one-student.png)
+![Get One Student](image/get-one-student.png)
+
 
 ---
 
@@ -167,7 +171,8 @@ PUT http://localhost:5050/students/<id>
 
 ### 📸 Screenshot
 
-![PUT Update Student](./image/put-update-student.png)
+![Update Student](image/put-update-student.png)
+
 
 ---
 
@@ -179,7 +184,8 @@ DELETE http://localhost:5050/students/<id>
 
 ### 📸 Screenshot
 
-![DELETE Student](./image/delete-student.png)
+![Delete Student](image/delete-student.png)
+
 
 ---
 
